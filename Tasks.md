@@ -18,4 +18,5 @@
 <h2>In Progress Tasks</h2>
 <ol>
 <li>Inventory items drop/use - Travis</li>
+<li>Main start menu - Travis</li>
 </ol>
