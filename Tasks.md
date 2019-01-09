@@ -14,6 +14,7 @@
 <li>Create controller and character functionality</li>
 <li>Create Inventory</li>
 <li>Create inventory menu, interaction menu and help menu</li>
+<li>Fixed green hue garbage by rebuilding the lighting with production quality instead of preview quality</li>
 </ol>
 <h2>In Progress Tasks</h2>
 <ol>
